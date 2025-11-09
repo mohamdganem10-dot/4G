@@ -1,0 +1,51 @@
+{
+  "name": "MikroTik Control Panel",
+  "short_name": "MikroTik CP",
+  "description": "تطبيق إدارة MikroTik RouterOS - إدارة المستخدمين والشبكة",
+  "start_url": "/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities", "networking"],
+  "shortcuts": [
+    {
+      "name": "إدارة المستخدمين",
+      "short_name": "المستخدمين",
+      "description": "إدارة مستخدمي الهوتسبوت",
+      "url": "/users.php",
+      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "النسخ الاحتياطية",
+      "short_name": "النسخ الاحتياطي",
+      "description": "إدارة النسخ الاحتياطية",
+      "url": "/backup.php",
+      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "التشخيص",
+      "short_name": "التشخيص",
+      "description": "تشخيص النظام",
+      "url": "/diagnostics.php",
+      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
+    }
+  ]
+}

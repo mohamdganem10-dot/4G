@@ -1,0 +1,13 @@
+{
+    "network_name": "4G WiFi",
+    "logo_url": "",
+    "background_color": "#ffffff",
+    "text_color": "#000000",
+    "border_color": "#da2525",
+    "font_size": 16,
+    "show_logo": true,
+    "show_network_name": true,
+    "card_width": 38,
+    "card_height": 23,
+    "layout": "horizontal"
+}

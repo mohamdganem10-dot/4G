@@ -1,0 +1,11 @@
+{
+    "system_name": "شبكة فور جي",
+    "company_name": "شركة فور جي نت",
+    "admin_email": "admin@example.com",
+    "timezone": "Asia\/Riyadh",
+    "language": "ar",
+    "maintenance_mode": false,
+    "debug_mode": false,
+    "session_timeout": 5,
+    "max_login_attempts": 5
+}

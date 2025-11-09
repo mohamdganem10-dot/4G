@@ -1,0 +1,46 @@
+{
+  "name": "mikrotik-control-panel",
+  "version": "1.0.0",
+  "description": "MikroTik RouterOS Control Panel - Mobile App",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server . -p 8080",
+    "build": "echo 'Building for production...'",
+    "capacitor:sync": "npx cap sync",
+    "capacitor:android": "npx cap add android && npx cap sync android",
+    "capacitor:ios": "npx cap add ios && npx cap sync ios",
+    "capacitor:build:android": "npm run build && npm run capacitor:sync && npx cap open android",
+    "capacitor:build:ios": "npm run build && npm run capacitor:sync && npx cap open ios",
+    "capacitor:copy": "npx cap copy",
+    "capacitor:update": "npx cap update"
+  },
+  "dependencies": {
+    "@capacitor/android": "^5.0.0",
+    "@capacitor/core": "^5.0.0",
+    "@capacitor/ios": "^5.0.0",
+    "@capacitor/splash-screen": "^5.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.0.0",
+    "http-server": "^14.1.1"
+  },
+  "author": "MikroTik Control Panel",
+  "license": "MIT",
+  "keywords": [
+    "mikrotik",
+    "routeros",
+    "network",
+    "control-panel",
+    "pwa",
+    "capacitor",
+    "mobile-app"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/mikrotik-control-panel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-repo/mikrotik-control-panel/issues"
+  },
+  "homepage": "https://github.com/your-repo/mikrotik-control-panel#readme"
+}
